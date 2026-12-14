@@ -1,0 +1,4 @@
+inventienda.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
