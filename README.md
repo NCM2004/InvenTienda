@@ -1,25 +1,21 @@
 # InvenTienda
 
-Prototipo web académico para apoyar el control de inventario y ventas de una tienda de barrio.
+Prototipo académico para apoyar el control básico de inventario y ventas de una tienda de barrio.
 
-## Probar el prototipo
+## Prototipo publicado
 
-Cuando termine la publicación, estará disponible en: <https://ncm2004.github.io/InvenTienda/>
-
-La aplicación trae productos de demostración y permite buscar, registrar productos, entradas, ventas, consultar alertas y exportar ventas o inventario a CSV. La información se guarda en el almacenamiento local del navegador, de modo que no se sincroniza entre dispositivos ni funciona como respaldo central.
+La versión de navegador está disponible en [GitHub Pages](https://ncm2004.github.io/InvenTienda/). Permite buscar productos, registrar entradas y ventas, consultar alertas y exportar inventario o ventas a CSV. Sus datos se guardan en el almacenamiento local del navegador y no se sincronizan entre dispositivos.
 
 ## Archivos
 
-- `index.html`: prototipo web interactivo, con clases JavaScript y almacenamiento local.
-- `index.php`: versión académica PHP construida a partir de la formulación de actividad 2.
-- `docs/Manual_tecnico_InvenTienda.pdf`: manual técnico y código fuente de la versión PHP.
+- `index.html`: prototipo visual de la actividad 4, con almacenamiento local.
+- `index.php`: implementación académica en PHP orientado a objetos, con SQLite y exportación CSV.
+- `docs/Manual_tecnico_InvenTienda.pdf`: manual actualizado, con historias de usuario, revisión funcional y código fuente.
 - `docs/Manual_tecnico_InvenTienda.docx`: versión editable del manual.
-- `.github/workflows/pages.yml`: publicación automática en GitHub Pages.
-
-El código PHP se conserva para la entrega de implementación orientada a objetos. La versión web de GitHub Pages es un prototipo de navegador y no reemplaza el registro real de pruebas de aceptación con un representante de la tienda.
+- `.github/workflows/pages.yml`: flujo de publicación del prototipo de navegador.
 
 ## Ejecución local de la versión PHP
 
-Requiere PHP 8 o superior con las extensiones `PDO` y `PDO_SQLite` habilitadas. Ejecuta `php -S localhost:8000` desde esta carpeta y abre <http://localhost:8000>. El archivo `inventienda.sqlite` se crea automáticamente. Acceso de demostración: `admin` / `admin123`.
+Requiere PHP 8 o superior con las extensiones `PDO` y `PDO_SQLite` habilitadas. Ejecuta `php -S localhost:8000` desde esta carpeta y abre <http://localhost:8000>. El archivo `inventienda.sqlite` se crea automáticamente. Acceso inicial de demostración: `admin` / `admin123`; cámbialo antes de usar información real.
 
-Ninguna de las dos versiones está lista para producción.
+La versión PHP guarda datos en SQLite y no comparte información automáticamente con el prototipo HTML. La gestión completa de usuarios, proveedores y edición de productos está pendiente. La validación con una persona representante de la tienda también está pendiente; el manual incluye las tareas y criterios para realizarla. Ninguna versión está lista para producción.
