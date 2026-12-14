@@ -1,32 +1,25 @@
 # InvenTienda
 
-Prototipo académico para el control básico de inventario y ventas de una tienda de barrio.
+Prototipo web académico para apoyar el control de inventario y ventas de una tienda de barrio.
 
-## Requisitos
+## Probar el prototipo
 
-- PHP 8 o superior
-- Extensiones `PDO` y `PDO_SQLite` habilitadas
+Cuando termine la publicación, estará disponible en: <https://ncm2004.github.io/InvenTienda/>
 
-## Inicio local
-
-Desde esta carpeta, inicia el servidor integrado de PHP:
-
-```bash
-php -S localhost:8000
-```
-
-Abre <http://localhost:8000>. La base `inventienda.sqlite` se crea automáticamente al iniciar.
-
-Acceso inicial para demostración: `admin` / `admin123`. Cambia esta clave antes de usar información real.
+La aplicación trae productos de demostración y permite buscar, registrar productos, entradas, ventas, consultar alertas y exportar ventas o inventario a CSV. La información se guarda en el almacenamiento local del navegador, de modo que no se sincroniza entre dispositivos ni funciona como respaldo central.
 
 ## Archivos
 
-- `index.php`: aplicación y reglas de inventario en PHP orientado a objetos.
-- `docs/Manual_tecnico_InvenTienda.pdf`: manual técnico y código fuente completo.
+- `index.html`: prototipo web interactivo, con clases JavaScript y almacenamiento local.
+- `index.php`: versión académica PHP construida a partir de la formulación de actividad 2.
+- `docs/Manual_tecnico_InvenTienda.pdf`: manual técnico y código fuente de la versión PHP.
 - `docs/Manual_tecnico_InvenTienda.docx`: versión editable del manual.
+- `.github/workflows/pages.yml`: publicación automática en GitHub Pages.
 
-## Alcance de esta versión
+El código PHP se conserva para la entrega de implementación orientada a objetos. La versión web de GitHub Pages es un prototipo de navegador y no reemplaza el registro real de pruebas de aceptación con un representante de la tienda.
 
-El prototipo implementa consulta y creación de productos, registro de entradas y ventas, control de existencias, alertas de stock/vencimiento y consulta de ventas recientes. La gestión completa de usuarios y roles, proveedores, edición de productos y exportación de reportes queda pendiente. La carpeta de entregas recibida no contenía el prototipo de la actividad 4; por eso esta versión se construyó a partir de los requisitos de la actividad 2 y debe cotejarse con aquel prototipo antes de presentarla como transcripción exacta.
+## Ejecución local de la versión PHP
 
-No es un sistema listo para producción.
+Requiere PHP 8 o superior con las extensiones `PDO` y `PDO_SQLite` habilitadas. Ejecuta `php -S localhost:8000` desde esta carpeta y abre <http://localhost:8000>. El archivo `inventienda.sqlite` se crea automáticamente. Acceso de demostración: `admin` / `admin123`.
+
+Ninguna de las dos versiones está lista para producción.
